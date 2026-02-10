@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5036846038275432731}
   - component: {fileID: 2609802858441176994}
   - component: {fileID: 847685098901284369}
+  - component: {fileID: 2271755163451981797}
   m_Layer: 0
   m_Name: Size_03 2_0
   m_TagString: Untagged
@@ -128,3 +129,19 @@ CapsuleCollider2D:
   m_Offset: {x: -0.008024179, y: 0.05933941}
   m_Size: {x: 0.73857564, y: 0.6337969}
   m_Direction: 1
+--- !u!114 &2271755163451981797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3441629504700152210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7fa0352a4d56abd42ad2fc69deb72448, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: NavMeshPlus::NavMeshPlus.Components.NavMeshModifierVolume
+  m_Size: {x: 0.87346697, y: 0.6705165, z: 4}
+  m_Center: {x: 0.004557371, y: 0.054024458, z: 0}
+  m_Area: 1
+  m_AffectedAgents: ffffffff

@@ -63,7 +63,7 @@ public class Player : MonoBehaviour
         return _isAlive;
     }
 
-    public void TakeDamage(Transform damageSource, int  damage)
+    public void TakeDamage(Transform damageSource, int damage)
     {
         if (_canTakeDamage && _isAlive)
         {
@@ -104,13 +104,13 @@ public class Player : MonoBehaviour
         inputVector = inputVector.normalized;
         rb.MovePosition(rb.position + inputVector * (_movingSpeed * Time.fixedDeltaTime));
 
-        if(Mathf.Abs(inputVector.x) > _minMovingSpeed || Mathf.Abs(inputVector.y) > _minMovingSpeed)
+        if (Mathf.Abs(inputVector.x) > _minMovingSpeed || Mathf.Abs(inputVector.y) > _minMovingSpeed)
         {
             _isRunning = true;
         }
         else
         {
-            _isRunning= false;
+            _isRunning = false;
         }
     }
 

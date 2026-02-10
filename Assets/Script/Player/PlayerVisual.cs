@@ -42,7 +42,7 @@ public class PlayerVisual : MonoBehaviour
         Vector3 mousePos = GameInput.Instance.GetMousePosition();
         Vector3 playerPos = Player.Instance.GetPlayerScreenPosition();
 
-        if(mousePos.x < playerPos.x)
+        if (mousePos.x < playerPos.x)
         {
             spriteRenderer.flipX = true;
         }
